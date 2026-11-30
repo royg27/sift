@@ -4981,5 +4981,162 @@
         }
       }
     ]
+  },
+  {
+    "id": "fairness-before-knowing-your-role",
+    "title": "Design the rules before you know your role",
+    "kicker": "A thought experiment about fairness",
+    "hook": "Would you choose the same rules if you did not know where you would end up?",
+    "type": "Book",
+    "category": "Philosophy",
+    "author": "John Rawls",
+    "source_title": "A Theory of Justice",
+    "source_url": "https://plato.stanford.edu/entries/original-position/",
+    "year": 1971,
+    "minutes": 3,
+    "art": "green",
+    "summary": "Rawls proposes evaluating principles of justice without knowing one's own position in society, as a way to remove personal advantage from the choice.",
+    "body": [
+      "Imagine agreeing on social rules before learning your own circumstances.",
+      "The parties retain general knowledge about society but lack information about their individual positions.",
+      "The device is intended to model impartiality rather than describe an actual historical agreement."
+    ],
+    "takeaways": [
+      "Personal stakes can distort judgments about rules.",
+      "Impartiality does not require ignorance of how society works.",
+      "The thought experiment is a starting point for reasoning about justice."
+    ],
+    "nuance": "Philosophers disagree about which principles would actually be selected under these conditions.",
+    "application": "When proposing a rule for a group, consider whether you would accept it from a different position in that group.",
+    "quiz": {
+      "question": "What information is withheld in Rawls's thought experiment?",
+      "choices": [
+        "All knowledge of economics",
+        "Your own social position",
+        "Every fact about human behavior"
+      ],
+      "answer": 1,
+      "explanation": "The restriction concerns particular circumstances, not general knowledge."
+    },
+    "slides": [
+      {
+        "kind": "cover",
+        "eyebrow": "PHILOSOPHY",
+        "title": "Choose before you know",
+        "html": "<p>Imagine designing a society before learning whether you will be wealthy or poor, powerful or powerless. Would the rules you favor today still appeal to you?</p><p>John Rawls made a version of this question central to his account of justice.</p>"
+      },
+      {
+        "kind": "visual",
+        "eyebrow": "THE ORIGINAL POSITION",
+        "title": "Remove the personal advantage",
+        "html": "<p>The imagined decision-makers can use general knowledge, but cannot tailor the rules to their own circumstances.</p>",
+        "visual": {
+          "type": "compare",
+          "left": {
+            "label": "Hidden",
+            "title": "Your particular situation",
+            "text": "Your wealth, status and natural advantages."
+          },
+          "right": {
+            "label": "Available",
+            "title": "General knowledge",
+            "text": "How people and societies function."
+          }
+        }
+      },
+      {
+        "kind": "interactive",
+        "eyebrow": "TRY IT",
+        "title": "Who gets the best shift?",
+        "html": "<p>Imagine a workplace where someone must always take an inconvenient shift. Design a rule before learning which employee you will be.</p>",
+        "interaction": {
+          "type": "reveal",
+          "prompt": "What changes?",
+          "answer": "You have reason to consider the burdens on every employee rather than protect your current position. This is an analogy, not Rawls's full theory."
+        }
+      },
+      {
+        "kind": "story",
+        "eyebrow": "THE LIMIT",
+        "title": "A fair question is not a unique answer",
+        "html": "<p>The device does not settle every disagreement about justice. Philosophers dispute what people would choose under its conditions. Its enduring value is the challenge it poses to rules designed around personal advantage.</p>"
+      }
+    ]
+  },
+  {
+    "id": "islands-became-botanically-alike",
+    "title": "Islands began losing their botanical uniqueness long ago",
+    "kicker": "An ancient footprint in fossil pollen",
+    "hook": "Can two distant islands become more alike without modern cargo ships?",
+    "type": "Paper",
+    "category": "Science",
+    "author": "Nichola A. Strandberg et al.",
+    "source_title": "Floristic homogenization of South Pacific islands commenced with human arrival",
+    "source_url": "https://www.nature.com/articles/s41559-023-02306-3",
+    "year": 2024,
+    "minutes": 3,
+    "art": "green",
+    "summary": "Fossil pollen from South Pacific islands reveals a long-term increase in vegetation similarity associated with human settlement.",
+    "body": [
+      "Researchers compared pollen records from 15 sites on 13 islands over five millennia.",
+      "Pairs of settled islands tended to have more similar vegetation than pairs where one or neither was settled.",
+      "Higher sites tended to show weaker homogenization."
+    ],
+    "takeaways": [
+      "Ecological uniqueness can decline even without a simple decline in local species counts.",
+      "Sediment records can reveal changes predating written history.",
+      "Human settlement is a plausible driver of the observed pattern."
+    ],
+    "nuance": "Pollen is an indirect record of vegetation, and observational comparisons cannot isolate every natural and human influence.",
+    "application": "When evaluating biodiversity, consider how different communities are from each other as well as how rich each is individually.",
+    "quiz": {
+      "question": "What evidence allowed researchers to compare ancient island vegetation?",
+      "choices": [
+        "Modern shipping records",
+        "Fossil pollen",
+        "Satellite photographs"
+      ],
+      "answer": 1,
+      "explanation": "Preserved pollen provides evidence of earlier plant communities."
+    },
+    "slides": [
+      {
+        "kind": "cover",
+        "eyebrow": "ECOLOGY",
+        "title": "Different islands, increasingly similar plants",
+        "html": "<p>Two islands can each retain many kinds of plants yet become less distinctive if their plant communities converge. A study of Pacific islands suggests that this process has deep historical roots.</p>"
+      },
+      {
+        "kind": "visual",
+        "eyebrow": "THE CONCEPT",
+        "title": "Local richness is not the whole story",
+        "html": "<p>Consider this imaginary example. Both islands have three plant types in either scenario, but their combined diversity changes.</p>",
+        "visual": {
+          "type": "compare",
+          "left": {
+            "label": "Before",
+            "title": "Distinct communities",
+            "text": "Island A: oak, fern, moss. Island B: palm, grass, orchid."
+          },
+          "right": {
+            "label": "After",
+            "title": "Similar communities",
+            "text": "Both islands: palm, fern, grass."
+          }
+        }
+      },
+      {
+        "kind": "story",
+        "eyebrow": "THE EVIDENCE",
+        "title": "Read the sediment",
+        "html": "<p>The researchers examined ancient pollen from 15 locations on 13 islands. Across roughly 5,000 years, vegetation became more similar. The pattern was stronger among pairs of islands that had both been settled.</p>"
+      },
+      {
+        "kind": "story",
+        "eyebrow": "THE LIMIT",
+        "title": "An association with settlement",
+        "html": "<p>Land use and introduced plants offer plausible explanations, but natural disturbances also affect vegetation. The study supports an ancient human contribution without establishing the precise cause of every change.</p>"
+      }
+    ]
   }
 ]
