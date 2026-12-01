@@ -5138,5 +5138,86 @@
         "html": "<p>Land use and introduced plants offer plausible explanations, but natural disturbances also affect vegetation. The study supports an ancient human contribution without establishing the precise cause of every change.</p>"
       }
     ]
+  },
+  {
+    "id": "seven-bridges-count-odd",
+    "title": "Seven bridges, and no possible walk",
+    "kicker": "The power of ignoring the map",
+    "hook": "Can you prove a walking route impossible without trying a single route?",
+    "type": "Book",
+    "category": "Mathematics",
+    "author": "Albert-László Barabási",
+    "source_title": "Network Science",
+    "source_url": "https://www.networksciencebook.com/chapter/2",
+    "year": 2016,
+    "minutes": 3,
+    "art": "green",
+    "summary": "The Königsberg bridge puzzle reveals how a simple count of connections can prove that a route is impossible.",
+    "body": [
+      "Euler replaced four land areas with points and seven bridges with connections.",
+      "Every intermediate arrival must be paired with a departure.",
+      "All four areas had odd numbers of bridges, but a walk has only two endpoints."
+    ],
+    "takeaways": [
+      "Connections can matter more than physical distances.",
+      "Parity can prove impossibility without exhaustive search.",
+      "A useful abstraction discards irrelevant details."
+    ],
+    "nuance": "The modern criterion also requires all relevant vertices to be connected; this is not a rule for finding the shortest route.",
+    "application": "When a routing problem seems complicated, first ask whether its connectivity alone imposes constraints.",
+    "quiz": {
+      "question": "Why was the original seven-bridge walk impossible?",
+      "choices": [
+        "The bridges were too long",
+        "Four areas had odd numbers of connections",
+        "The walk had to start on an island"
+      ],
+      "answer": 1,
+      "explanation": "Only the start and finish can have an unpaired bridge crossing."
+    },
+    "slides": [
+      {
+        "kind": "cover",
+        "eyebrow": "MATHEMATICS",
+        "title": "A walk nobody could complete",
+        "html": "<p>Imagine a town divided by a river into four land areas, joined by seven bridges. Can you cross each bridge exactly once? In the eighteenth century, Euler found a way to answer without testing every possible itinerary.</p>"
+      },
+      {
+        "kind": "story",
+        "eyebrow": "THE ABSTRACTION",
+        "title": "Throw away the distances",
+        "html": "<p>Replace each land area with a point and each bridge with a connection. The length of a bridge and the shape of an island no longer matter. Only the pattern of connections survives.</p>"
+      },
+      {
+        "kind": "visual",
+        "eyebrow": "THE RULE",
+        "title": "Arrivals need departures",
+        "html": "<p>At an intermediate stop, each bridge used to arrive must be matched by one used to leave. Only the endpoints can have an unmatched crossing.</p>",
+        "visual": {
+          "type": "compare",
+          "left": {
+            "label": "Even",
+            "title": "Four bridges",
+            "text": "Two arrivals and two departures can pair up."
+          },
+          "right": {
+            "label": "Odd",
+            "title": "Three bridges",
+            "text": "One crossing remains unmatched."
+          }
+        }
+      },
+      {
+        "kind": "interactive",
+        "eyebrow": "TRY IT",
+        "title": "Count the odd areas",
+        "html": "<p>The four areas in Königsberg had five, three, three and three bridges. All four counts are odd. A single walk can have at most two endpoints.</p>",
+        "interaction": {
+          "type": "reveal",
+          "prompt": "Could adding one bridge between two of the odd areas remove the obstruction?",
+          "answer": "Yes. Both counts become even, leaving two odd areas. The connected network now permits a walk using each bridge once."
+        }
+      }
+    ]
   }
 ]
