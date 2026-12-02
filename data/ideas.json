@@ -5219,5 +5219,86 @@
         }
       }
     ]
+  },
+  {
+    "id": "orwell-language-hides-agency",
+    "title": "A sentence can make responsibility disappear",
+    "kicker": "The politics of vague language",
+    "hook": "What changes when a sentence names the person who made a decision?",
+    "type": "Essay",
+    "category": "Philosophy",
+    "author": "George Orwell",
+    "source_title": "Politics and the English Language",
+    "source_url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/politics-and-the-english-language/",
+    "year": 1946,
+    "minutes": 3,
+    "art": "green",
+    "summary": "Orwell argues that habitual abstractions and euphemisms can conceal the concrete consequences of political decisions, even from the writer.",
+    "body": [
+      "An abstract description can obscure who acted and who was affected.",
+      "Habitual phrases can substitute for examining what a statement actually means.",
+      "Rewriting a claim concretely can expose questions that the original wording avoided."
+    ],
+    "takeaways": [
+      "Ask who acted and what happened.",
+      "Separate clarity from agreement.",
+      "Treat familiar phrases as invitations to inspect meaning."
+    ],
+    "nuance": "Orwell offers a critical argument illustrated by examples, not experimental evidence that plain language always improves reasoning. Technical vocabulary and passive constructions can be appropriate.",
+    "application": "When reading an institutional announcement, try rewriting it with a named actor, action and consequence, without inventing missing facts.",
+    "quiz": {
+      "question": "What is the main purpose of rewriting a vague announcement concretely?",
+      "choices": [
+        "To make every sentence shorter",
+        "To reveal what happened and who was responsible",
+        "To prove that the announcement is false"
+      ],
+      "answer": 1,
+      "explanation": "Concrete wording makes the underlying claim easier to inspect; it does not establish whether the claim is true."
+    },
+    "slides": [
+      {
+        "kind": "cover",
+        "eyebrow": "LANGUAGE & POWER",
+        "title": "Who made the decision?",
+        "html": "<p>Imagine a notice announcing that service reductions have become necessary. Did a machine fail, did funding disappear, or did someone choose to close a service? The sentence sounds informative, yet leaves the most important questions unanswered.</p>"
+      },
+      {
+        "kind": "visual",
+        "eyebrow": "AN INVENTED EXAMPLE",
+        "title": "Same event, different visibility",
+        "html": "<p>Suppose a council voted to close a library. Two descriptions can refer to the same event while making its human consequences very differently visible.</p>",
+        "visual": {
+          "type": "compare",
+          "left": {
+            "label": "Abstract",
+            "title": "Service consolidation",
+            "text": "Library provision will be rationalized."
+          },
+          "right": {
+            "label": "Concrete",
+            "title": "A named decision",
+            "text": "The council voted to close the neighborhood library."
+          }
+        }
+      },
+      {
+        "kind": "story",
+        "eyebrow": "ORWELL, 1946",
+        "title": "Language feeds back into thought",
+        "html": "<p>Orwell argued that unclear thinking produces unclear prose, and habitual unclear prose can in turn discourage careful thinking. His concern was not simply elegance: political language can soften the appearance of actions that deserve scrutiny.</p>"
+      },
+      {
+        "kind": "interactive",
+        "eyebrow": "TRY IT",
+        "title": "Find the missing information",
+        "html": "<p>A fictional company announces that staffing adjustments have been implemented. Before accepting or criticizing the decision, identify what the announcement leaves unspecified.</p>",
+        "interaction": {
+          "type": "reveal",
+          "prompt": "What would you ask?",
+          "answer": "Who decided? Were jobs eliminated, reassigned or left vacant? Who was affected? The wording alone cannot answer these questions."
+        }
+      }
+    ]
   }
 ]
