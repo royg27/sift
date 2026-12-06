@@ -5300,5 +5300,81 @@
         }
       }
     ]
+  },
+  {
+    "id": "aztec-trash-reveals-trade",
+    "title": "The richest clue may be in the rubbish",
+    "kicker": "Archaeology beyond the palace",
+    "hook": "What can a broken pot tell us about an empire's ordinary citizens?",
+    "type": "Essay",
+    "category": "History",
+    "author": "Michael E Smith",
+    "source_title": "Energised crowding",
+    "source_url": "https://aeon.co/essays/life-in-early-cities-on-neighbourhoods-and-energised-crowding",
+    "year": 2022,
+    "minutes": 3,
+    "art": "green",
+    "summary": "Archaeologist Michael E Smith describes how excavating domestic refuse in an Aztec province revealed evidence of trade and material prosperity that contradicted his expectations of isolated, impoverished households.",
+    "body": [
+      "Monuments disproportionately document elites.",
+      "Domestic refuse can preserve evidence of exchange and everyday consumption.",
+      "Comparing households can help reconstruct the distribution of resources."
+    ],
+    "takeaways": [
+      "Choose evidence that represents the population you want to understand.",
+      "Discarded objects can reveal economic connections.",
+      "Distinguish material indicators from complete measures of well-being."
+    ],
+    "nuance": "The reported excavations concern particular communities; imported goods do not establish universal prosperity or equal political power.",
+    "application": "When interpreting a historical collection, ask whose possessions were preserved and whose daily life is missing.",
+    "quiz": {
+      "question": "Why were imported fragments in household refuse informative?",
+      "choices": [
+        "They proved everyone was wealthy",
+        "They revealed connections beyond the local community",
+        "They identified the empire's ruler"
+      ],
+      "answer": 1,
+      "explanation": "Objects originating elsewhere provide evidence of exchange, without proving that everyone enjoyed the same standard of living."
+    },
+    "slides": [
+      {
+        "kind": "cover",
+        "eyebrow": "ARCHAEOLOGY",
+        "title": "Where would you dig?",
+        "html": "<p>Imagine trying to reconstruct a vanished empire. Its grandest building is an obvious place to begin. But if you want to understand how ordinary families lived, a pile of discarded household objects might be a better starting point.</p>"
+      },
+      {
+        "kind": "story",
+        "eyebrow": "A SURPRISE IN MEXICO",
+        "title": "The households were connected",
+        "html": "<p>Michael E Smith expected the provincial Aztec communities he excavated to have been relatively poor and cut off. Instead, their discarded possessions included imported materials and objects associated with activities beyond basic subsistence.</p>"
+      },
+      {
+        "kind": "visual",
+        "eyebrow": "TWO WINDOWS ON THE PAST",
+        "title": "Different evidence, different questions",
+        "html": "<p>Neither source tells the whole story. The choice of excavation site changes which parts of society become visible.</p>",
+        "visual": {
+          "type": "compare",
+          "left": {
+            "label": "Palace",
+            "title": "Elite power",
+            "text": "Public displays, royal possessions and concentrated resources."
+          },
+          "right": {
+            "label": "Household",
+            "title": "Daily economy",
+            "text": "Consumption, exchange and differences between families."
+          }
+        }
+      },
+      {
+        "kind": "story",
+        "eyebrow": "THE LIMIT",
+        "title": "A clue is not a census",
+        "html": "<p>Imported possessions suggest participation in wider exchange networks. They cannot alone establish how equally resources were distributed, how free people were, or whether other provinces enjoyed similar conditions. The lesson is to widen the evidence before widening the conclusion.</p>"
+      }
+    ]
   }
 ]
