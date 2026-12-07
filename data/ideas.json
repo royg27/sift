@@ -5376,5 +5376,88 @@
         "html": "<p>Imported possessions suggest participation in wider exchange networks. They cannot alone establish how equally resources were distributed, how free people were, or whether other provinces enjoyed similar conditions. The lesson is to widen the evidence before widening the conclusion.</p>"
       }
     ]
+  },
+  {
+    "id": "chemical-handles-living-cells",
+    "title": "Give a hidden molecule a handle",
+    "kicker": "Chemistry inside living cells",
+    "hook": "How do you make a cell reveal its sugars without disrupting its machinery?",
+    "type": "Essay",
+    "category": "Science",
+    "author": "Royal Swedish Academy of Sciences",
+    "source_title": "Their functional chemistry works wonders",
+    "source_url": "https://www.nobelprize.org/uploads/2022/10/popular-chemistryprize2022.pdf",
+    "year": 2022,
+    "minutes": 3,
+    "art": "green",
+    "summary": "Carolyn Bertozzi developed selective chemical reactions to attach visible labels to sugars on living cells, including a copper-free reaction driven by molecular ring strain.",
+    "body": [
+      "Cells incorporate modified sugars into surface carbohydrates.",
+      "A small chemical handle allows a fluorescent label to attach selectively.",
+      "A strained ring enables the reaction without a copper catalyst."
+    ],
+    "takeaways": [
+      "Make the target distinguishable before trying to observe it.",
+      "Selectivity matters as much as reaction speed.",
+      "A reaction suitable for a flask may be unsuitable for a living cell."
+    ],
+    "nuance": "Bioorthogonality is a design goal, not a guarantee that every label or reaction is harmless in every biological setting.",
+    "application": "When designing a measurement, ask whether the probe changes the process you intend to observe.",
+    "quiz": {
+      "question": "Why was a copper-free reaction valuable?",
+      "choices": [
+        "It made all sugars fluorescent naturally",
+        "It avoided a potentially toxic catalyst",
+        "It stopped cellular metabolism"
+      ],
+      "answer": 1,
+      "explanation": "The strained ring enabled coupling without requiring copper, making the method better suited to living systems."
+    },
+    "slides": [
+      {
+        "kind": "cover",
+        "eyebrow": "CHEMISTRY",
+        "title": "How do you see an invisible sugar?",
+        "html": "<p>Cells wear a complicated coat of carbohydrates. To investigate it, you need a way to mark selected molecules among countless others. But a chemical probe that damages the cell may destroy the very process you want to study.</p>"
+      },
+      {
+        "kind": "visual",
+        "eyebrow": "THE TRICK",
+        "title": "Install a tiny attachment point",
+        "html": "<p>Bertozzi exploited the cell's own sugar-processing machinery, then used a selective reaction to attach a fluorescent marker.</p>",
+        "visual": {
+          "type": "steps",
+          "items": [
+            {
+              "label": "1",
+              "title": "Feed",
+              "text": "Supply a modified sugar carrying a chemical handle."
+            },
+            {
+              "label": "2",
+              "title": "Incorporate",
+              "text": "The cell builds it into surface carbohydrates."
+            },
+            {
+              "label": "3",
+              "title": "Label",
+              "text": "Attach a fluorescent marker to the handle."
+            }
+          ]
+        }
+      },
+      {
+        "kind": "story",
+        "eyebrow": "A CHEMICAL OBSTACLE",
+        "title": "Remove the copper",
+        "html": "<p>A useful coupling reaction ordinarily relied on copper, which can harm living cells. Bertozzi's approach used a strained ring-shaped molecule instead. The ring's stored strain helped drive the reaction without that catalyst.</p>"
+      },
+      {
+        "kind": "story",
+        "eyebrow": "THE BIGGER IDEA",
+        "title": "Observe without disturbing",
+        "html": "<p>The achievement was not simply making something glow. It was designing a reaction that could operate alongside cellular chemistry. This does not make every probe harmless: researchers still need to test whether their particular labeling procedure changes the biology.</p>"
+      }
+    ]
   }
 ]
