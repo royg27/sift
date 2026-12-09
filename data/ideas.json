@@ -5459,5 +5459,183 @@
         "html": "<p>The achievement was not simply making something glow. It was designing a reaction that could operate alongside cellular chemistry. This does not make every probe harmless: researchers still need to test whether their particular labeling procedure changes the biology.</p>"
       }
     ]
+  },
+  {
+    "id": "schelling-neighborhood-chain",
+    "title": "Nobody planned the divided neighborhood",
+    "kicker": "Small choices, collective consequences",
+    "hook": "Can a mixed neighborhood become divided even when residents tolerate diversity?",
+    "type": "Book",
+    "category": "Economics",
+    "author": "Thomas C. Schelling",
+    "source_title": "Micromotives and Macrobehavior",
+    "source_url": "https://www.uu.nl/sites/default/files/c5_schelling1978_sorting_mixing.pdf",
+    "year": 1978,
+    "minutes": 3,
+    "art": "green",
+    "summary": "Schelling's checkerboard model shows how modest preferences about nearby neighbors can trigger a cascade of moves and produce pronounced segregation.",
+    "body": [
+      "Represent households with two kinds of coins on a board with vacant spaces.",
+      "Let dissatisfied households relocate according to a local neighborhood rule.",
+      "Each relocation changes the conditions faced by other households."
+    ],
+    "takeaways": [
+      "Individual intentions and collective outcomes can differ.",
+      "Moving changes the incentives of others.",
+      "A visible pattern does not uniquely identify its cause."
+    ],
+    "nuance": "This is a demonstration of a possible mechanism, not a complete account of residential segregation. Discrimination, housing costs, policy and historical exclusion also matter.",
+    "application": "When investigating a collective outcome, examine how one person's decision changes the options of the next.",
+    "quiz": {
+      "question": "What makes a small preference potentially produce a large divide?",
+      "choices": [
+        "Every household must demand total separation",
+        "Moves change other households' neighborhoods",
+        "The board has no vacant spaces"
+      ],
+      "answer": 1,
+      "explanation": "Relocation changes local conditions and can trigger further relocation."
+    },
+    "slides": [
+      {
+        "kind": "cover",
+        "eyebrow": "A SOCIAL PUZZLE",
+        "title": "Nobody planned the divided neighborhood",
+        "html": "<p>Imagine a mixed neighborhood where residents are willing to live alongside people unlike themselves, but prefer not to be in a very small minority. Could their individual choices nevertheless produce sharply separated communities? Economist Thomas Schelling explored this puzzle with coins and a checkerboard.</p>"
+      },
+      {
+        "kind": "visual",
+        "eyebrow": "THE MECHANISM",
+        "title": "One move changes the next decision",
+        "html": "<p>In the model, households respond to their immediate surroundings. Their decisions alter those surroundings for everyone nearby.</p>",
+        "visual": {
+          "type": "flow",
+          "items": [
+            {
+              "label": "1",
+              "title": "Move",
+              "text": "A household leaves a location it finds unsuitable."
+            },
+            {
+              "label": "2",
+              "title": "Change",
+              "text": "The mix of neighbors changes at both locations."
+            },
+            {
+              "label": "3",
+              "title": "Repeat",
+              "text": "Other households may now decide to relocate."
+            }
+          ]
+        }
+      },
+      {
+        "kind": "story",
+        "eyebrow": "THE SURPRISE",
+        "title": "The outcome can exceed the intention",
+        "html": "<p>Under some rules, an initially mixed board develops large clusters of similar households. The final arrangement can be much more divided than any individual household required. The result depends on the rules, initial arrangement and available spaces.</p>"
+      },
+      {
+        "kind": "story",
+        "eyebrow": "THE LIMIT",
+        "title": "A mechanism is not the whole explanation",
+        "html": "<p>Real neighborhoods are not checkerboards. Housing prices, discriminatory institutions and historical policies shape who can move where. Schelling's model is valuable because it isolates one possible feedback mechanism, not because it excuses discrimination or explains every observed divide.</p>"
+      }
+    ]
+  },
+  {
+    "id": "shape-texture-cue-conflict",
+    "title": "When an AI sees elephant skin instead of a cat",
+    "kicker": "What visual recognition actually learns",
+    "hook": "If an image has a cat's outline and an elephant's texture, which animal will a classifier recognize?",
+    "type": "Paper",
+    "category": "Deep Learning",
+    "author": "Robert Geirhos et al.",
+    "source_title": "ImageNet-trained CNNs are biased towards texture; increasing shape bias improves accuracy and robustness",
+    "source_url": "https://arxiv.org/abs/1811.12231",
+    "year": 2019,
+    "minutes": 3,
+    "art": "green",
+    "summary": "Cue-conflict experiments revealed that tested ImageNet-trained convolutional networks favored texture more than human observers did. Changing training images shifted the recognition strategy of the same architecture.",
+    "body": [
+      "Construct images whose shape and texture suggest different categories.",
+      "Compare human and network classifications.",
+      "Train the same network architecture on stylized images and repeat the evaluation."
+    ],
+    "takeaways": [
+      "Correct predictions can conceal different recognition strategies.",
+      "Conflicting cues can reveal which evidence a model favors.",
+      "Training data can change learned behavior without changing architecture."
+    ],
+    "nuance": "The results concern specific convolutional models, training datasets and experimental stimuli. They do not establish that all AI systems ignore shape or that shape-based recognition guarantees robustness.",
+    "application": "To audit a classifier, construct examples where two normally correlated cues disagree.",
+    "quiz": {
+      "question": "What allowed the researchers to distinguish shape from texture preference?",
+      "choices": [
+        "Images where the cues suggested different categories",
+        "Counting the network's layers",
+        "Testing only ordinary photographs"
+      ],
+      "answer": 0,
+      "explanation": "Conflicting cues reveal which kind of evidence the classifier favors."
+    },
+    "slides": [
+      {
+        "kind": "cover",
+        "eyebrow": "DEEP LEARNING",
+        "title": "Is it a cat or an elephant?",
+        "html": "<p>Imagine a picture with the silhouette of a cat but the wrinkled surface of an elephant. Both cues are meaningful, yet they point to different answers. Such a picture can reveal how a recognition system makes its decision.</p>"
+      },
+      {
+        "kind": "visual",
+        "eyebrow": "THE EXPERIMENT",
+        "title": "Make the clues disagree",
+        "html": "<p>Researchers presented images with conflicting visual cues to people and convolutional neural networks.</p>",
+        "visual": {
+          "type": "compare",
+          "left": {
+            "label": "SHAPE",
+            "title": "Cat",
+            "text": "The overall outline suggests a cat."
+          },
+          "right": {
+            "label": "TEXTURE",
+            "title": "Elephant",
+            "text": "The surface pattern suggests an elephant."
+          }
+        }
+      },
+      {
+        "kind": "story",
+        "eyebrow": "THE FINDING",
+        "title": "Same task, different strategies",
+        "html": "<p>The tested networks trained on ordinary ImageNet photographs favored texture more strongly than the human observers. A correct answer on an ordinary photograph would not have exposed that difference, because its outline and surface usually agree.</p>"
+      },
+      {
+        "kind": "visual",
+        "eyebrow": "CHANGE THE TRAINING",
+        "title": "Keep the architecture, change the clues",
+        "html": "<p>The authors trained a ResNet-50 on stylized images. Its preferences shifted toward shape, and the study reported benefits on several distortion tests.</p>",
+        "visual": {
+          "type": "compare",
+          "left": {
+            "label": "ORIGINAL",
+            "title": "Ordinary photos",
+            "text": "Surface patterns often predict the category."
+          },
+          "right": {
+            "label": "STYLIZED",
+            "title": "Altered appearance",
+            "text": "Surface appearance becomes less dependable."
+          }
+        }
+      },
+      {
+        "kind": "story",
+        "eyebrow": "WHAT IT MEANS",
+        "title": "Accuracy is not an explanation",
+        "html": "<p>A model can succeed for reasons different from ours. To understand what it learned, test situations where plausible cues disagree. These experiments do not imply that every neural network ignores shape, or that preferring shape makes a system universally robust.</p>"
+      }
+    ]
   }
 ]
