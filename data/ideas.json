@@ -5637,5 +5637,81 @@
         "html": "<p>A model can succeed for reasons different from ours. To understand what it learned, test situations where plausible cues disagree. These experiments do not imply that every neural network ignores shape, or that preferring shape makes a system universally robust.</p>"
       }
     ]
+  },
+  {
+    "id": "darwin-divergence-niches",
+    "title": "Competition can reward becoming different",
+    "kicker": "Evolution is a branching process",
+    "hook": "Why doesn't competition produce just one perfect kind of animal?",
+    "type": "Book",
+    "category": "Science",
+    "author": "Charles Darwin",
+    "source_title": "On the Origin of Species",
+    "source_url": "https://darwin-online.org.uk/content/contentblock?basepage=1&itemID=F373&viewtype=text",
+    "year": 1859,
+    "minutes": 3,
+    "art": "green",
+    "summary": "Darwin's principle of divergence explains how descendants of a common ancestor can benefit from exploiting different ecological opportunities rather than competing for exactly the same resources.",
+    "body": [
+      "Darwin considered how descendants of a predator might exploit different prey or habitats.",
+      "Heritable differences that improve reproductive success can accumulate across generations.",
+      "Different ecological opportunities can favor different adaptations."
+    ],
+    "takeaways": [
+      "Fitness depends on ecological context.",
+      "Competition can favor divergence rather than uniformity.",
+      "Evolutionary branching is contingent, not inevitable."
+    ],
+    "nuance": "Darwin explicitly allowed intermediate forms to persist. Divergence depends on ecological opportunities and does not imply that every lineage splits or that competition always increases diversity.",
+    "application": "When observing related species, compare their diets and habitats rather than ranking them on a single scale of superiority.",
+    "quiz": {
+      "question": "Why might competition favor divergent traits?",
+      "choices": [
+        "Different traits can provide access to different resources",
+        "All mutations improve survival",
+        "Evolution always favors extremes"
+      ],
+      "answer": 0,
+      "explanation": "Different ecological opportunities can favor different inherited traits."
+    },
+    "slides": [
+      {
+        "kind": "cover",
+        "eyebrow": "EVOLUTION",
+        "title": "Why isn't there one perfect animal?",
+        "html": "<p>If natural selection rewards successful traits, why does nature contain so many different forms? In 1859, Darwin proposed that competition itself could help explain the branching diversity of life.</p>"
+      },
+      {
+        "kind": "visual",
+        "eyebrow": "A THOUGHT EXPERIMENT",
+        "title": "One ancestor, different opportunities",
+        "html": "<p>Darwin imagined descendants of a predator exploiting different foods or habitats. Consider two hypothetical branches competing for different resources.</p>",
+        "visual": {
+          "type": "compare",
+          "left": {
+            "label": "BRANCH A",
+            "title": "Tree climbers",
+            "text": "Traits that help catch prey above ground may be favored."
+          },
+          "right": {
+            "label": "BRANCH B",
+            "title": "Water hunters",
+            "text": "Traits that help obtain food in water may be favored."
+          }
+        }
+      },
+      {
+        "kind": "story",
+        "eyebrow": "THE MECHANISM",
+        "title": "Small differences accumulate",
+        "html": "<p>If inherited traits improve reproductive success in different settings, those traits can become more common over generations. The descendants may gradually become less alike. No animal needs to anticipate the eventual outcome.</p>"
+      },
+      {
+        "kind": "story",
+        "eyebrow": "THE LIMIT",
+        "title": "A tree, not a ladder",
+        "html": "<p>Darwin explicitly cautioned that intermediate forms could survive. Ecological opportunities determine whether divergence is advantageous. Instead of asking which species is superior, ask which conditions favor its particular traits.</p>"
+      }
+    ]
   }
 ]
