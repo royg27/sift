@@ -5713,5 +5713,93 @@
         "html": "<p>Darwin explicitly cautioned that intermediate forms could survive. Ecological opportunities determine whether divergence is advantageous. Instead of asking which species is superior, ask which conditions favor its particular traits.</p>"
       }
     ]
+  },
+  {
+    "id": "lemons-drive-out-good-cars",
+    "title": "When bad cars push good cars out of the market",
+    "kicker": "The economics of hidden quality",
+    "hook": "What if a buyer's reasonable caution makes the entire market worse?",
+    "type": "Paper",
+    "category": "Economics",
+    "author": "George A. Akerlof",
+    "source_title": "The Market for 'Lemons': Quality Uncertainty and the Market Mechanism",
+    "source_url": "https://www.sfu.ca/~allen/Ackerlof.pdf",
+    "year": 1970,
+    "minutes": 3,
+    "art": "sage",
+    "summary": "Akerlof's theoretical model shows how buyers' inability to distinguish good used cars from defective ones can discourage owners of good cars from selling, reducing the quality of the remaining market.",
+    "body": [
+      "A seller knows more about a used car than a prospective buyer. A buyer who cannot distinguish quality may offer a price reflecting the expected quality of cars on sale.",
+      "That offer can be unattractive to owners of excellent cars. If they withdraw, the remaining selection becomes worse, giving buyers reason to lower their offers again.",
+      "The mechanism is called adverse selection. Credible inspections, warranties or reputations can help when they convey information that buyers otherwise lack."
+    ],
+    "takeaways": [
+      "The goods offered for sale depend on the price buyers will pay.",
+      "Hidden quality can prevent mutually beneficial trades.",
+      "Credible information can improve market functioning."
+    ],
+    "nuance": "The original paper develops a theoretical mechanism, not a measurement of how often real used-car markets collapse.",
+    "application": "When buying something whose quality is difficult to observe, ask what independent evidence would distinguish a good seller from a bad one.",
+    "quiz": {
+      "question": "Why might good cars disappear from Akerlof's hypothetical market?",
+      "choices": [
+        "Good cars cost less to manufacture",
+        "Buyers cannot distinguish quality and offer too little for good cars",
+        "Sellers are required to sell defective cars first"
+      ],
+      "answer": 1,
+      "explanation": "A pooled price reflecting uncertain quality can discourage owners of high-quality cars from selling."
+    },
+    "slides": [
+      {
+        "kind": "cover",
+        "eyebrow": "HIDDEN INFORMATION",
+        "title": "Why would the best cars disappear?",
+        "html": "<p>Imagine shopping for a used car. The owner knows its history, but you cannot reliably tell whether it is excellent or defective. Your perfectly reasonable caution could change which cars are offered to you in the first place.</p>"
+      },
+      {
+        "kind": "visual",
+        "eyebrow": "ADVERSE SELECTION",
+        "title": "A market can unravel",
+        "html": "<p>Akerlof's 1970 model describes a feedback loop driven by unequal information.</p>",
+        "visual": {
+          "type": "flow",
+          "items": [
+            {
+              "label": "01",
+              "title": "Uncertain quality",
+              "text": "Buyers offer a price based on expected quality."
+            },
+            {
+              "label": "02",
+              "title": "Good sellers leave",
+              "text": "Owners of better cars may reject that price."
+            },
+            {
+              "label": "03",
+              "title": "Expectations fall",
+              "text": "The remaining selection is worse, so offers can fall further."
+            }
+          ]
+        }
+      },
+      {
+        "kind": "interactive",
+        "eyebrow": "BREAK THE LOOP",
+        "title": "What could make a good car worth more?",
+        "html": "<p>Imagine that an independent mechanic can reliably distinguish a well-maintained car from a defective one. How might that change the price a cautious buyer is willing to offer?</p>",
+        "interaction": {
+          "type": "reveal",
+          "prompt": "Reveal the mechanism",
+          "answer": "Credible evidence lets buyers distinguish quality instead of pricing every car as an uncertain gamble."
+        }
+      },
+      {
+        "kind": "story",
+        "eyebrow": "THE LIMIT",
+        "title": "A mechanism, not a universal prediction",
+        "html": "<p>The paper uses a simplified theoretical market. It does not establish that real used-car markets always collapse. Inspections, warranties and reputation can reduce the information gap. The broader lesson is that information affects not only prices but also which trades become possible.</p>"
+      }
+    ]
   }
 ]
