@@ -5801,5 +5801,81 @@
         "html": "<p>The paper uses a simplified theoretical market. It does not establish that real used-car markets always collapse. Inspections, warranties and reputation can reduce the information gap. The broader lesson is that information affects not only prices but also which trades become possible.</p>"
       }
     ]
+  },
+  {
+    "id": "same-painting-different-story",
+    "title": "The same painting can tell a different story",
+    "kicker": "How reproduction changes art",
+    "hook": "Can a caption change a painting without changing a single brushstroke?",
+    "type": "Book",
+    "category": "Ideas",
+    "author": "John Berger",
+    "source_title": "Ways of Seeing",
+    "source_url": "https://www.ways-of-seeing.com/ch1",
+    "year": 1972,
+    "minutes": 3,
+    "art": "sage",
+    "summary": "Berger argues that reproducing paintings makes their interpretation sensitive to new surroundings, cropping and accompanying words.",
+    "body": [
+      "A painting encountered in its original setting and a photograph of it in a magazine offer different viewing experiences.",
+      "A reproduction can isolate a detail or place an image beside a persuasive caption. The new arrangement can steer interpretation.",
+      "Berger's argument invites us to examine the editorial choices surrounding images rather than treating them as neutral windows."
+    ],
+    "takeaways": [
+      "Reproduction changes the context of viewing.",
+      "Cropping and captions can guide interpretation.",
+      "Look beyond the image to its presentation."
+    ],
+    "nuance": "This is an argument in visual criticism, not an experimental finding that every viewer responds identically.",
+    "application": "When an image seems to prove a point, seek the uncropped version and compare its original context.",
+    "quiz": {
+      "question": "What is Berger's central insight about reproduced paintings?",
+      "choices": [
+        "Their pigments become brighter",
+        "Their interpretation can change with presentation",
+        "Their original meaning is always lost"
+      ],
+      "answer": 1,
+      "explanation": "A new context can direct attention and interpretation without changing the original artwork."
+    },
+    "slides": [
+      {
+        "kind": "cover",
+        "eyebrow": "ART AND CONTEXT",
+        "title": "One picture, two stories",
+        "html": "<p>Imagine a painting of a crowded harbor. A textbook presents it as a record of commerce. An advertisement uses the same scene to evoke adventure. Nothing in the original canvas has changed, yet you may notice very different things.</p>"
+      },
+      {
+        "kind": "visual",
+        "eyebrow": "THE FRAME",
+        "title": "What surrounds the image?",
+        "html": "<p>In his 1972 book, Berger examines how reproductions give images new contexts. Consider this invented example.</p>",
+        "visual": {
+          "type": "compare",
+          "left": {
+            "label": "Museum",
+            "title": "A harbor scene",
+            "text": "A complete painting invites attention to its composition."
+          },
+          "right": {
+            "label": "Advertisement",
+            "title": "A promise of adventure",
+            "text": "A cropped ship and slogan direct attention toward travel."
+          }
+        }
+      },
+      {
+        "kind": "story",
+        "eyebrow": "THE EDITOR",
+        "title": "Selection is interpretation",
+        "html": "<p>A photograph of a painting can travel far beyond its gallery. Whoever selects the crop, caption or neighboring images can influence what it communicates. Berger asks us to notice these choices rather than assume the reproduction is simply a transparent copy.</p>"
+      },
+      {
+        "kind": "story",
+        "eyebrow": "LOOK AGAIN",
+        "title": "Find the missing frame",
+        "html": "<p>Next time a picture seems to settle an argument, look for its original setting. What was excluded? Who supplied the caption? This is a critical reading technique, not a guarantee that every image is misleading or that every viewer will interpret it alike.</p>"
+      }
+    ]
   }
 ]
