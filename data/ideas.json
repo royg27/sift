@@ -5877,5 +5877,157 @@
         "html": "<p>Next time a picture seems to settle an argument, look for its original setting. What was excluded? Who supplied the caption? This is a critical reading technique, not a guarantee that every image is misleading or that every viewer will interpret it alike.</p>"
       }
     ]
+  },
+  {
+    "id": "roemer-light-travel-time",
+    "title": "How a moon revealed the speed of light",
+    "kicker": "A cosmic clock with a delayed signal",
+    "hook": "What if a clock seems slow because its signal has farther to travel?",
+    "type": "Book",
+    "category": "Science",
+    "author": "Steven Soter and Neil deGrasse Tyson (eds.)",
+    "source_title": "Cosmic Horizons: Astronomy at the Cutting Edge",
+    "source_url": "https://www.amnh.org/learn-teach/curriculum-collections/cosmic-horizons-book/ole-roemer-speed-of-light",
+    "year": 2000,
+    "minutes": 3,
+    "art": "sage",
+    "summary": "In 1676, Ole Rømer interpreted discrepancies in the timing of Io's eclipses as evidence that light travels at a finite speed.",
+    "body": [
+      "Io repeatedly passes into Jupiter's shadow, providing a recurring astronomical event.",
+      "As Earth moved farther from Jupiter, the observed eclipses accumulated delays. Rømer interpreted this as additional travel time for light.",
+      "The observations made a finite light speed measurable; the early numerical estimate was imperfect."
+    ],
+    "takeaways": [
+      "A signal's arrival time is not its emission time.",
+      "Changing distance can reveal propagation delay.",
+      "A systematic discrepancy can reveal new physics."
+    ],
+    "nuance": "The early estimate depended on imperfect astronomical measurements; Huygens subsequently calculated a speed from the delay.",
+    "application": "When comparing timestamps from distant instruments, distinguish the event from the arrival of its signal.",
+    "quiz": {
+      "question": "Why did Io's eclipses appear increasingly late as Earth moved away?",
+      "choices": [
+        "Io stopped orbiting",
+        "Light had farther to travel",
+        "Earth's clocks stopped"
+      ],
+      "answer": 1,
+      "explanation": "The growing distance increased the time needed for light to reach the observer."
+    },
+    "slides": [
+      {
+        "kind": "cover",
+        "eyebrow": "ASTRONOMY",
+        "title": "A clock that seems to drift",
+        "html": "<p>Imagine watching a lighthouse flash at regular intervals while sailing away from it. If its signal traveled slowly enough, the flashes would seem farther apart. In 1676, an astronomer found a cosmic version of this effect.</p>"
+      },
+      {
+        "kind": "story",
+        "eyebrow": "THE CLUE",
+        "title": "Jupiter's repeating shadow",
+        "html": "<p>Io repeatedly disappears into Jupiter's shadow. Ole Rømer studied the timing of these eclipses and found a pattern: the apparent intervals grew as Earth receded from Jupiter and shrank as it approached.</p>"
+      },
+      {
+        "kind": "visual",
+        "eyebrow": "THE EXPLANATION",
+        "title": "Same event, different arrival",
+        "html": "<p>The changing separation offered an explanation without requiring Io's orbit to change with Earth's position.</p>",
+        "visual": {
+          "type": "compare",
+          "left": {
+            "label": "Nearer",
+            "title": "Shorter journey",
+            "text": "The eclipse signal arrives sooner."
+          },
+          "right": {
+            "label": "Farther",
+            "title": "Longer journey",
+            "text": "The eclipse signal arrives later."
+          }
+        }
+      },
+      {
+        "kind": "story",
+        "eyebrow": "THE DISCOVERY",
+        "title": "Measure the messenger",
+        "html": "<p>Combine a change in distance with the corresponding delay and you can estimate the signal's speed. The early calculation was inaccurate by modern standards, but it demonstrated that light's travel time was measurable. Sometimes the apparent error is the discovery.</p>"
+      }
+    ]
+  },
+  {
+    "id": "monty-hall-selection",
+    "title": "Two remaining doors, unequal odds",
+    "kicker": "The information hidden in a choice",
+    "hook": "When someone removes a losing option, should you change your mind?",
+    "type": "Book",
+    "category": "Mathematics",
+    "author": "Martin Peterson",
+    "source_title": "An Introduction to Decision Theory",
+    "source_url": "https://www.cambridge.org/core/books/abs/an-introduction-to-decision-theory/mathematics-of-probability/AD77B84B5CFEC7A58DB36CDE5441A3CB",
+    "year": 2009,
+    "minutes": 3,
+    "art": "sage",
+    "summary": "The Monty Hall puzzle shows how the process that selects information can matter as much as the information itself.",
+    "body": [
+      "Choose one of three doors hiding one prize and two goats. A knowledgeable host always reveals a goat behind another door and offers a switch.",
+      "Your initial choice is wrong in two of three equally likely prize placements. Switching wins in exactly those cases.",
+      "The result depends on the host's rules, not merely the existence of two unopened doors."
+    ],
+    "takeaways": [
+      "Switching wins with probability two thirds under standard rules.",
+      "The host's action is constrained by hidden information.",
+      "Ask how evidence was selected."
+    ],
+    "nuance": "If the host opens doors randomly or offers a switch selectively, the calculation may differ.",
+    "application": "When interpreting a curated set of examples, ask what selection procedure produced it.",
+    "quiz": {
+      "question": "Under the standard Monty Hall rules, when does switching win?",
+      "choices": [
+        "Whenever the initial choice was wrong",
+        "Only when the initial choice was right",
+        "Exactly half the time"
+      ],
+      "answer": 0,
+      "explanation": "The host removes the other losing door whenever your initial choice is wrong."
+    },
+    "slides": [
+      {
+        "kind": "cover",
+        "eyebrow": "PROBABILITY",
+        "title": "Would you switch?",
+        "html": "<p>Three doors conceal one prize and two goats. You choose a door. A host who knows their contents always opens another door hiding a goat, then offers you the remaining closed door. Is switching worth it?</p>"
+      },
+      {
+        "kind": "visual",
+        "eyebrow": "COUNT THE CASES",
+        "title": "Your first guess decides everything",
+        "html": "<p>Assume the prize is equally likely to be behind each door. Instead of counting closed doors, count the possible outcomes of your original guess.</p>",
+        "visual": {
+          "type": "compare",
+          "left": {
+            "label": "1 in 3",
+            "title": "First guess right",
+            "text": "Switching loses."
+          },
+          "right": {
+            "label": "2 in 3",
+            "title": "First guess wrong",
+            "text": "Switching wins because the host removes the other goat."
+          }
+        }
+      },
+      {
+        "kind": "story",
+        "eyebrow": "THE MECHANISM",
+        "title": "The host is not neutral",
+        "html": "<p>Two doors remain, but they did not survive the same process. Your door survived because you picked it. The other survived the host's informed elimination. That difference explains why always switching wins twice as often as always staying.</p>"
+      },
+      {
+        "kind": "story",
+        "eyebrow": "BEYOND THE GAME",
+        "title": "Ask how evidence arrived",
+        "html": "<p>The result relies on the host always following the stated rules. Change those rules and the odds may change. Whenever evidence is filtered by someone with extra knowledge, investigate the filtering procedure before interpreting what remains.</p>"
+      }
+    ]
   }
 ]
