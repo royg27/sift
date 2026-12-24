@@ -6029,5 +6029,81 @@
         "html": "<p>The result relies on the host always following the stated rules. Change those rules and the odds may change. Whenever evidence is filtered by someone with extra knowledge, investigate the filtering procedure before interpreting what remains.</p>"
       }
     ]
+  },
+  {
+    "id": "wari-knots-counting",
+    "title": "When numbers were tied into string",
+    "kicker": "The archaeology of counting",
+    "hook": "Could a bundle of ancient cords reveal how a civilization counted?",
+    "type": "Paper",
+    "category": "History",
+    "author": "Gary Urton",
+    "source_title": "From Middle Horizon cord-keeping to the rise of Inka khipus in the central Andes",
+    "source_url": "https://dash.harvard.edu/entities/publication/73120378-cba8-6bd4-e053-0100007fdf3b",
+    "year": 2014,
+    "minutes": 3,
+    "art": "sage",
+    "summary": "Knotted cords attributed to the pre-Inka Wari culture contain patterns consistent with counting in fives, unlike the decimal organization of later Inka records.",
+    "body": [
+      "Andean record keepers used cords and knots rather than ink on paper.",
+      "Urton examined eight early specimens and reported radiocarbon dating for four. Repeated groups of five knots suggest a possible numerical convention.",
+      "Later Inka cords used decimal place values. The contrast suggests that a recording technology can persist while its numerical conventions change."
+    ],
+    "takeaways": [
+      "Physical objects can encode numerical information.",
+      "Repeated patterns can offer clues to ancient counting conventions.",
+      "A recording medium can survive changes in its underlying code."
+    ],
+    "nuance": "The base-five interpretation is a hypothesis based on a small surviving collection, not a complete decipherment of Wari records.",
+    "application": "When examining an unfamiliar record system, distinguish its physical medium from the conventions that give its marks meaning.",
+    "quiz": {
+      "question": "What evidence suggested a possible base-five convention?",
+      "choices": [
+        "Repeated clusters of five knots",
+        "Five surviving written dictionaries",
+        "A decimal inscription"
+      ],
+      "answer": 0,
+      "explanation": "The recurring knot groupings motivated the interpretation; they do not establish a complete decoding."
+    },
+    "slides": [
+      {
+        "kind": "cover",
+        "eyebrow": "ANDEAN ARCHAEOLOGY",
+        "title": "A record you can touch",
+        "html": "<p>Imagine keeping accounts without paper or ink. In the Andes, record keepers could use hanging cords and knots. Surviving examples offer archaeologists a chance to investigate not only what people recorded, but how they organized numbers.</p>"
+      },
+      {
+        "kind": "story",
+        "eyebrow": "THE EVIDENCE",
+        "title": "Look for repetition",
+        "html": "<p>In 2014, Gary Urton studied eight early cord records probably associated with the Wari culture. He reported radiocarbon dating for four specimens. A recurring pattern caught his attention: knots appeared in clusters of five.</p>"
+      },
+      {
+        "kind": "visual",
+        "eyebrow": "TWO CONVENTIONS",
+        "title": "Same medium, different arithmetic",
+        "html": "<p>The proposed earlier convention contrasts with the decimal organization of later Inka records.</p>",
+        "visual": {
+          "type": "compare",
+          "left": {
+            "label": "Earlier Wari",
+            "title": "Groups of five",
+            "text": "A possible base-five convention."
+          },
+          "right": {
+            "label": "Later Inka",
+            "title": "Decimal places",
+            "text": "Numbers organized around powers of ten."
+          }
+        }
+      },
+      {
+        "kind": "story",
+        "eyebrow": "THE LIMIT",
+        "title": "A clue is not a translation",
+        "html": "<p>Repeated groupings suggest a counting convention, but do not reveal everything the cords meant. The small surviving sample leaves room for uncertainty. The broader insight is that a technology for storing information can outlast the conventions used to encode it.</p>"
+      }
+    ]
   }
 ]
