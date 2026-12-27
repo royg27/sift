@@ -6105,5 +6105,155 @@
         "html": "<p>Repeated groupings suggest a counting convention, but do not reveal everything the cords meant. The small surviving sample leaves room for uncertainty. The broader insight is that a technology for storing information can outlast the conventions used to encode it.</p>"
       }
     ]
+  },
+  {
+    "id": "japonisme-borrow-the-grammar",
+    "title": "Borrow the grammar, not the costume",
+    "kicker": "How Japanese prints changed European art",
+    "hook": "What can an artist borrow from another culture without painting its objects?",
+    "type": "Essay",
+    "category": "Ideas",
+    "author": "Colta Feller Ives",
+    "source_title": "Japonisme",
+    "source_url": "https://www.metmuseum.org/essays/japonisme",
+    "year": 2004,
+    "minutes": 3,
+    "art": "sage",
+    "summary": "Japanese prints influenced European artists not only through their subjects but through their visual organization. Degas adopted compositional devices rather than simply depicting Japanese objects.",
+    "body": [
+      "Japanese prints circulated widely in nineteenth-century Europe.",
+      "Degas drew inspiration from asymmetry, elevated viewpoints and unconventional framing rather than relying on Japanese costumes or props.",
+      "Mary Cassatt produced ten color etchings after visiting an exhibition of Japanese prints in Paris in 1890."
+    ],
+    "takeaways": [
+      "Influence can operate at the level of structure rather than subject.",
+      "A new visual convention can transform familiar scenes."
+    ],
+    "nuance": "Japanese art was one of several influences on these artists; the exchange occurred in a particular historical and commercial context.",
+    "application": "Compare two artworks by looking at where the artist places the subject, what is omitted, and where the viewer seems to stand.",
+    "quiz": {
+      "question": "What did Degas particularly borrow from Japanese prints?",
+      "choices": [
+        "Ways of organizing a picture",
+        "Only Japanese clothing",
+        "A rule against depicting everyday life"
+      ],
+      "answer": 0,
+      "explanation": "His borrowing included compositional devices such as asymmetry and elevated viewpoints."
+    },
+    "slides": [
+      {
+        "kind": "cover",
+        "eyebrow": "ART ACROSS CULTURES",
+        "title": "Borrow the grammar, not the costume",
+        "html": "<p>Imagine discovering an unfamiliar art tradition. You could paint its clothes and objects, or you could learn a new way to arrange a picture. In nineteenth-century Europe, Japanese prints offered artists both possibilities.</p>"
+      },
+      {
+        "kind": "visual",
+        "eyebrow": "TWO KINDS OF INFLUENCE",
+        "title": "Subject versus structure",
+        "html": "<p>Edgar Degas was especially interested in the second kind of borrowing.</p>",
+        "visual": {
+          "type": "compare",
+          "left": {
+            "label": "Subject",
+            "title": "What is depicted",
+            "text": "A kimono or a fan."
+          },
+          "right": {
+            "label": "Structure",
+            "title": "How it is depicted",
+            "text": "An off-center figure, an elevated viewpoint, an unexpected empty space."
+          }
+        }
+      },
+      {
+        "kind": "story",
+        "eyebrow": "A NEW WAY TO SEE",
+        "title": "Ordinary life, unfamiliar framing",
+        "html": "<p>Mary Cassatt visited an exhibition of Japanese prints in Paris in 1890 and subsequently made ten color etchings. The encounter helped her explore fresh ways to depict everyday experiences. The subject could remain familiar while the visual language changed.</p>"
+      },
+      {
+        "kind": "story",
+        "eyebrow": "LOOK AGAIN",
+        "title": "Notice the invisible choices",
+        "html": "<p>When looking at a picture, ask where the viewer seems to stand, what the frame cuts away and which areas remain empty. These choices are easy to overlook because we tend to name the objects first. Artistic influence can change those choices without changing the objects at all.</p>"
+      }
+    ]
+  },
+  {
+    "id": "nagel-moral-luck-outcomes",
+    "title": "Same mistake, different blame",
+    "kicker": "The puzzle of moral luck",
+    "hook": "Should two equally careless people deserve different blame just because one was unlucky?",
+    "type": "Essay",
+    "category": "Philosophy",
+    "author": "Thomas Nagel",
+    "source_title": "Moral Luck (in Mortal Questions)",
+    "source_url": "https://rintintin.colorado.edu/~vancecd/phil1100/Nagel1.pdf",
+    "year": 1979,
+    "minutes": 3,
+    "art": "sage",
+    "summary": "Nagel explores the tension between judging people only for what they control and our tendency to judge them differently when chance changes the consequences of their actions.",
+    "body": [
+      "Imagine two equally careless drivers, only one of whom happens to encounter a pedestrian.",
+      "The choices may be equally reckless, yet the consequences can prompt different moral judgments.",
+      "Nagel uses such tensions to question how moral responsibility can be reconciled with the pervasive influence of luck."
+    ],
+    "takeaways": [
+      "The quality of a choice and its consequences can diverge.",
+      "Moral responsibility raises questions that outcome-based judgments alone cannot settle."
+    ],
+    "nuance": "This is a philosophical problem, not experimental evidence or a claim that consequences should never matter.",
+    "application": "When reviewing a mistake, distinguish the decision, the foreseeable risk and the actual harm.",
+    "quiz": {
+      "question": "What makes moral luck philosophically puzzling?",
+      "choices": [
+        "We judge people for outcomes partly outside their control",
+        "All decisions have identical outcomes",
+        "Luck always excuses negligence"
+      ],
+      "answer": 0,
+      "explanation": "The puzzle is the tension between control and ordinary moral assessment."
+    },
+    "slides": [
+      {
+        "kind": "cover",
+        "eyebrow": "ETHICS",
+        "title": "Same mistake, different blame",
+        "html": "<p>Two drivers make the same careless decision. One arrives home without incident. The other encounters a pedestrian and causes harm. If their choices were equally reckless, should the difference in what happened change how much we blame them?</p>"
+      },
+      {
+        "kind": "visual",
+        "eyebrow": "THE TENSION",
+        "title": "Choice and consequence",
+        "html": "<p>Thomas Nagel asks how these two ways of judging a person can fit together.</p>",
+        "visual": {
+          "type": "compare",
+          "left": {
+            "label": "Control",
+            "title": "What they chose",
+            "text": "Both accepted the same foreseeable risk."
+          },
+          "right": {
+            "label": "Outcome",
+            "title": "What happened",
+            "text": "Only one caused actual harm."
+          }
+        }
+      },
+      {
+        "kind": "story",
+        "eyebrow": "THE PUZZLE",
+        "title": "Luck reaches further",
+        "html": "<p>The problem extends beyond accidents. People do not choose every circumstance in which they must act, or every trait that shapes their responses. If responsibility requires complete control, it becomes difficult to explain many ordinary judgments of character and conduct.</p>"
+      },
+      {
+        "kind": "story",
+        "eyebrow": "AN OPEN QUESTION",
+        "title": "Separate the questions",
+        "html": "<p>When evaluating a mistake, ask separately whether the decision was reasonable and what harm needs to be repaired. These questions need not have identical answers. Nagel exposes a philosophical tension rather than offering a universal rule for assigning blame.</p>"
+      }
+    ]
   }
 ]
